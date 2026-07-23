@@ -5,6 +5,7 @@ A sleek, always-on-top digital clock widget with a built-in stopwatch.
 ## 🐍 Python Desktop Widget
 
 The desktop version runs as a borderless, transparent (where supported) overlay on your screen. 
+<img width="434" height="217" alt="image" src="https://github.com/user-attachments/assets/a4067afb-b537-4984-aeab-9f3cc5cbbe6c" />
 
 ### Features
 * **Always on Top**: Keeps the widget above your other windows.
